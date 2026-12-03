@@ -591,7 +591,7 @@
  * Allows remapping which physical fan pin is used for part cooling.
  * By default: FAN0 -> FAN0_PIN, FAN1 -> FAN1_PIN, etc.
  */
-//#define PART_COOLING_FAN0_PIN   FAN0_PIN
+#define PART_COOLING_FAN0_PIN   FAN0_PIN
 //#define PART_COOLING_FAN1_PIN   FAN1_PIN
 //#define PART_COOLING_FAN2_PIN   FAN2_PIN
 //#define PART_COOLING_FAN3_PIN   FAN3_PIN
